@@ -7,7 +7,7 @@
 **Sintomas e sinais vitais transformados em um nível de prioridade, em tempo real.**<br>
 Protótipo inspirado no Protocolo de Manchester.
 
-![Versão](https://img.shields.io/badge/vers%C3%A3o-0.1.0-1d8beb?style=for-the-badge)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0.0-1d8beb?style=for-the-badge)
 ![Status](https://img.shields.io/badge/status-prot%C3%B3tipo-c99a00?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/idioma-pt--BR-2e9e4f?style=for-the-badge)
 
